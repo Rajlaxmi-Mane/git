@@ -1,0 +1,40 @@
+1. Basic Git commands
+Command	Use
+git --version	Check Git version
+git config --list	View Git configuration
+git status	Check file changes
+git init	Create a new Git repository
+git clone URL	Download a repository
+git help	Open Git help
+
+2. Git configuration
+git config --global user.name "Your Name"
+
+
+Sets your Git username.
+git config --global user.email "you@example.com"
+
+
+Sets your Git email.
+git config --list
+
+
+Displays your Git settings.
+3. Add and commit commands
+Command	Use
+git add .	Add all changes to staging
+git add filename	Add a specific file
+git commit -m "message"	Save changes in Git
+git commit -am "message"	Stage and commit modified tracked files
+git log	View commit history
+git log --oneline	View short commit history
+
+4. Branch commands
+Command	Use
+git branch	List branches
+git branch branchname	Create a branch
+git checkout branchname	Switch branches
+git switch branchname	Switch branches
+git switch -c branchname	Create and switch branch
+git branch -d branchname	Delete a merged branch
+git branch -M branchname	Rename current branch

@@ -2,4 +2,6 @@ git init
 git pull
 git commit -m "msg"
 git push
-git switch -c branch
+git switch -c branchname
+
+token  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p
