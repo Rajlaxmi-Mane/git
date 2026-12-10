@@ -1,5 +1,5 @@
-git init
-git pull
+git init  //intialize git
+git pull  // update latest code
 git commit -m "msg"
 git push
 git switch -c branchname
